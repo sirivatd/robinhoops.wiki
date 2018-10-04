@@ -4,5 +4,5 @@ Welcome to the FantasyTrade wiki!
 
 [Schema](schema)
 
-[Sample State]('sample state')
+[Sample State](sample)
 
