@@ -76,4 +76,10 @@ column name     | data type | details
 `value  `      | integer   | not null
 `purchase_date  `      | date   | not null
 `total_gain_loss  `      | integer   | not null
+`last_price  `      | float   | not null
+`percent_change  `      | float   | not null
+`today_return` | float | not null
+`equity` | float | not null
+
+
 
