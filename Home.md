@@ -2,7 +2,7 @@ Welcome to the FantasyTrade wiki!
 
 ## Table of contents
 
-[Schema](schema)
+* [Schema](schema)
 
-[Sample State](sample state)
+* [Sample State](https://github.com/sirivatd/fantasy-trade/wiki/sample-state)
 
