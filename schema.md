@@ -38,6 +38,16 @@ column name     | data type | details
 `plus_minus_per_game` | integer | not null
 `symbol` | string| not null
 
+## `accounts`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id  `      | integer   | not null, indexed, unique
+`total_value` | integer  | not null
+`experience`   | string    | not null
+`percent_gain` | integer | not null
+
+
 ## `stocks`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -53,6 +63,17 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `type  `      | string    | not null
 `number_of_shares` | integer    | not null
-`user_id`   | integer   | not null
+`account_id`   | integer   | not null
 `stock_id`   | integer    | not null
+
+## `user_stocks`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`account_id  `      | date   | not null
+`stock_id  `      | integer   | not null
+`number_of_shares  `      | integer   | not null
+`value  `      | integer   | not null
+`purchase_date  `      | date   | not null
+`total_gain_loss  `      | integer   | not null
 
