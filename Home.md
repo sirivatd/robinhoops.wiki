@@ -5,6 +5,6 @@ Welcome to the TradeBlitz wiki!
 * [MVP list](https://github.com/sirivatd/trade-blitz/wiki/mvp-list)
 * [Schema](schema)
 * [Sample State](https://github.com/sirivatd/fantasy-trade/wiki/sample-state)
-* [Frontend routes and components](schema)
+* [Frontend routes and components](https://github.com/sirivatd/trade-blitz/wiki/_new)
 * [Backend routes](schema)
 
