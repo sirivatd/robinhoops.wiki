@@ -1,4 +1,4 @@
-Welcome to the FantasyTrade wiki!
+Welcome to the TradeBlitz wiki!
 
 ## Table of contents
 
