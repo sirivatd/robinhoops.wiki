@@ -6,5 +6,5 @@ Welcome to the TradeBlitz wiki!
 * [Schema](schema)
 * [Sample State](https://github.com/sirivatd/fantasy-trade/wiki/sample-state)
 * [Frontend routes and components](https://github.com/sirivatd/trade-blitz/wiki/_new)
-* [Backend routes](schema)
+* [Backend routes](https://github.com/sirivatd/trade-blitz/wiki/backend-routes)
 
