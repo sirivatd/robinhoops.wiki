@@ -1,3 +1,6 @@
+# MVP List
+TradeBlitz, a Robinhood.com clone, is a web application that allows users to invest in top athletes whose value will update based on live sports stats and real-time Twitter sentiment
+
 ### 1. Hosting on Heroku (10/09/2018, 1 day)
 
 ### 2. New account creation, login, and guest/demo login (10/11/2018, 2 days)
