@@ -81,6 +81,18 @@ column name     | data type | details
 * `account_id` references `accounts`
 * `stock_id` references `stocks`
 
+## `watchlists`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`account_id  `      | integer    | not null, indexed, foreign key
+`date_added` | date    | not null
+`stock_id`   | integer    | not null, indexed, foreign key
+
+* index on `[:account_id, :stock_id], unique: true`
+* `account_id` references `accounts`
+* `stock_id` references `stocks`
+
 
 ## `user_stocks`
 column name     | data type | details
