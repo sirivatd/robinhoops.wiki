@@ -49,7 +49,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `user_id  `      | integer   | not null, indexed, unique, foreign key
 `total_value` | float  | not null
-`experience`   | string    | not null
+`user_investment_experience`   | string    | not null
 `percent_change` | float | not null
 
 * index on `user_id`
@@ -62,7 +62,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `athlete_id  `      | integer    | not null, indexed, unique
 `price` | integer    | not null
-`quantity`   | integer    | not null
+`total_num_shares`   | integer    | not null
 
 * index on `athlete_id`
 * `athlete_id` references `athletes`
