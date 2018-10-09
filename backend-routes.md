@@ -22,6 +22,7 @@
 * `PATCH /api/stocks/:id` - user updates quantity of shares holding
 * `DELETE /api/stocks/:id` - user sells shares of an athlete
 
+
 ### `watchlist`
 * `POST /api/watchlist` - user adds stock to watchlist
 * `DELETE /api/watchlist/:id` - user removes athlete from watchlist
