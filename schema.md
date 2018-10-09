@@ -77,6 +77,8 @@ column name     | data type | details
 `stock_id`   | integer    | not null, foreign key
 `purchase_date` | date | not null
 `purchase_price` | float | not null
+`today_return` | float | not null
+`equity` | float | not null
 
 * `account_id` references `accounts`
 * `stock_id` references `stocks`
@@ -93,21 +95,6 @@ column name     | data type | details
 * `account_id` references `accounts`
 * `stock_id` references `stocks`
 
-
-## `user_stocks`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`account_id  `      | date   | not null
-`stock_id  `      | integer   | not null
-`number_of_shares  `      | integer   | not null
-`value  `      | integer   | not null
-`purchase_date  `      | date   | not null
-`total_gain_loss  `      | integer   | not null
-`last_price  `      | float   | not null
-`percent_change  `      | float   | not null
-`today_return` | float | not null
-`equity` | float | not null
 
 
 
