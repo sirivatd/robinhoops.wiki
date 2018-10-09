@@ -26,6 +26,7 @@ column name     | data type | details
 `birthplace`   | string    | 
 `highschool` | string   | 
 `college`   | string   | 
+`image_url` | string |
 `games_played` | integer    | not null
 `two_pointers_made`   | float    | not null
 `two_pointer_percentage` | float  | not null
