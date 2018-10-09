@@ -25,10 +25,10 @@
 * User can search athlete/stocks by typing in partials/symbols in search bar
 * User can navigate to athlete page by clicking on result
 
-### 7. Sport News (10/17/2018, 1 day)
-* News links to external original news source
+### 7. A production README (10/17/2018, 1 day)
 
-### 8. A production README
+### 8. Sport News (bonus)
+* News links to external original news source
 
 ### 9. Profile Page (bonus)
 * User has private profile page
