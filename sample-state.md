@@ -12,11 +12,11 @@ entities: {
     1: {
       id: 1,
       name: 'Lebron James',
-      twitter_sentiment_positive: 84,
-      twitter_sentiment_negative: 16,
-      twitter_handle: '@kingjames',
-      jersey_number: 23,
-      team_name: 'Los Angelos Lakers',
+      twitterSentimentPositive: 84,
+      twitterSentimentNegative: 16,
+      twitterHandle: '@kingjames',
+      jerseyNumber: 23,
+      teamName: 'Los Angelos Lakers',
       position: 'Small Forward',
       ...
     }
