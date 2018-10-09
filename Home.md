@@ -1,5 +1,7 @@
 Welcome to the TradeBlitz wiki!
 
+[Live Site](https://tradeblitz.io)
+
 ## Table of contents
 
 * [MVP list](https://github.com/sirivatd/trade-blitz/wiki/mvp-list)
