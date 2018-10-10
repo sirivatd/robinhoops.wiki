@@ -1,6 +1,6 @@
 Welcome to the TradeBlitz wiki!
 
-[Live Site](www.tradeblitz.io)
+[Live Site](http://www.tradeblitz.io)
 
 ## Table of contents
 
