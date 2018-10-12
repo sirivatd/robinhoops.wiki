@@ -1,6 +1,6 @@
 Welcome to the TradeBlitz wiki!
 
-[Live Site](http://www.blitztrade.io)
+[Live Site](http://www.robinhoops.io)
 
 ## Table of contents
 
