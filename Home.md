@@ -1,4 +1,4 @@
-Welcome to the TradeBlitz wiki!
+Welcome to the Robinhoops wiki!
 
 [Live Site](http://www.robinhoops.io)
 
